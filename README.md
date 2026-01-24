@@ -58,7 +58,12 @@ Shows the relationship between sales volume and profit over time.
 Profit by Product (Line Chart)
 Highlights profit trends at the product level.
 
-🛠️ **Tools & Technologie**s
+🛠️ **Tools & Technologies**
 Power BI Desktop
 DAX for KPI calculations
 Data modeling and interactive visualizations
+
+**Screenshots**
+https://github.com/ketancgurav1995/PowerBI/blob/main/Financial%20Analysis.png
+https://github.com/ketancgurav1995/PowerBI/blob/main/Profit%20analysis.png
+https://github.com/ketancgurav1995/PowerBI/blob/main/Sales%20analysis%20report.pbit
